@@ -52,7 +52,7 @@ The app scrapes live schedule data from the E-Bus Xpress website and gracefully 
 
 | Home | Schedule | Booking | Map |
 |------|----------|---------|-----|
-| *(home.png)* | *(schedule.png)* | *(booking.png)* | *(map.png)* |
+| *![Home Screen](assets/images/home.png)* | *![Schedule](assets/images/sch.png)* | *![Booking](assets/images/bok.png)* | *![Map](assets/images/map.png)* |
 
 ---
 
