@@ -1,0 +1,64 @@
+name: ebus_xpress
+description: "E-Bus Xpress - Live Bus Schedules & Booking"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+  html: ^0.15.4
+  provider: ^6.1.2
+  intl: ^0.19.0
+  url_launcher: ^6.2.6
+  shared_preferences: ^2.3.2
+  shimmer: ^3.0.0
+  flutter_screenutil: ^5.9.3
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  permission_handler: ^11.4.0
+  flutter_native_splash: ^2.3.9 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_native_splash:
+  color: "F6FBF6"          # matches your splash background
+  android_12:
+    color: "F6FBF6"
+    android: true
+    ios: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/ebus_logo.png"
+  background_color: "#FFFFFF"
+  adaptive_icon_background: "#1A6B3A"
+  adaptive_icon_foreground: "assets/images/ebus_logo.png"
+  adaptive_icon_margin: 10
+  remove_alpha_channel: false
+  web:
+    generate: true
+    image_path: "assets/images/ebus_logo.png"
+    background_color: "#FFFFFF"
+  windows:
+    generate: true
+    image_path: "assets/images/ebus_logo.png"
+    icon_size: 48
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/widget_img.png
+    - assets/images/bg_img.png
+    
