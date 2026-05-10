@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\ebus_xpress\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Get-ChildItem -Path \"c:\\\\ebus_xpress\" -Force)",
+      "Bash(Select-Object Name, Mode)",
+      "Bash(Select-Object Name, FullName)",
+      "Bash(git -C \"c:\\\\ebus_xpress\" log --oneline)",
+      "Bash(Test-Path \"c:\\\\ebus_xpress\\\\README.md\")"
+    ]
+  }
+}
